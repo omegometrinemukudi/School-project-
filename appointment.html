@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment | Treasure Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>✚ TREASURE HOSPITAL</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="appointment.html">Appointment</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="page-title">
+    <h1>Book An Appointment</h1>
+    <p>Request your hospital appointment today.</p>
+</section>
+
+<section class="appointment">
+    <h2>Appointment Form</h2>
+
+    <form action="mailto:info@treasurehospital.example"
+          method="post" enctype="text/plain">
+
+        <label>Patient Name</label>
+        <input type="text" name="Patient Name" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="Phone Number" required>
+
+        <label>Email Address</label>
+        <input type="email" name="Email" required>
+
+        <label>Select Department</label>
+        <select name="Department" required>
+            <option value="">Choose Department</option>
+            <option>General Consultation</option>
+            <option>Family Healthcare</option>
+            <option>Child Healthcare</option>
+            <option>Other</option>
+        </select>
+
+        <label>Appointment Date</label>
+        <input type="date" name="Date" required>
+
+        <label>Appointment Time</label>
+        <input type="time" name="Time" required>
+
+        <button type="submit" class="btn">
+            Submit Appointment
+        </button>
+    </form>
+
+    <p>Submitting this form sends an email request; it does not confirm an appointment.</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Treasure Hospital. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
